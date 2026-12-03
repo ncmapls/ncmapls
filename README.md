@@ -36,7 +36,12 @@ hobbies: programming, gaming, anime/manga
 
 <p align="center">
   <img src="https://github-readme-stats-opal-psi-50.vercel.app/api?username=ncmapls&amp;show_icons=true&amp;theme=tokyonight&amp;card_width=400&amp;line_height=24" alt="ncmapls GitHub stats">
-  <img src="https://github-readme-stats-opal-psi-50.vercel.app/api/top-langs/?username=ncmapls&amp;theme=tokyonight&amp;layout=compact&amp;langs_count=8" alt="Most used languages">
+</p>
+
+<h3 align="center">Most Used Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,js,ts" alt="Go, JavaScript, TypeScript">
 </p>
 
 <h3 align="center">Thanks for Reading &lt;3</h3>
