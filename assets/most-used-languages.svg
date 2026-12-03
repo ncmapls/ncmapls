@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="270" height="172" viewBox="0 0 270 172" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="437" height="189" viewBox="0 0 437 189" role="img" aria-labelledby="title description">
   <title id="title">Most Used Languages</title>
   <desc id="description">Go, JavaScript, and TypeScript</desc>
-  <rect x=".5" y=".5" width="269" height="171" rx="5" fill="#1a1b27" stroke="#e4e2e2"/>
+  <rect x=".5" y=".5" width="436" height="188" rx="5" fill="#1a1b27" stroke="#e4e2e2"/>
   <g font-family="Segoe UI, Ubuntu, sans-serif">
     <text x="25" y="35" fill="#70a5fd" font-size="18" font-weight="600">Most Used Languages</text>
     <g fill="#38bdae" font-size="14" font-weight="600">
