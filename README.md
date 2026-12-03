@@ -21,7 +21,7 @@ hobbies: programming, gaming, anime/manga
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,nodejs,react,neovim,git,gcp,aws,docker,postgres,mongodb" alt="Python, TypeScript, React, Go, Git, Google Cloud, Docker, PostgreSQL and MongoDB">
+    <img src="https://skillicons.dev/icons?i=python,ts,nodejs,react,go,neovim,git,gcp,aws,docker,postgres,mongodb" alt="Python, TypeScript, React, Go, Git, Google Cloud, Docker, PostgreSQL and MongoDB">
   </a>
 </p>
 
