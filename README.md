@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cutive+Mono&amp;size=26&amp;pause=1600&amp;color=D4A8FF&amp;center=true&amp;vCenter=true&amp;width=360&amp;lines=nevercallmeagain;ncmapls%40github" alt="nevercallmeagain · ncmapls@github">
+</p>
 
-<!--
-**ncmapls/ncmapls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+ncmapls@github ~ % whoami
+nevercallmeagain
 
-Here are some ideas to get you started:
+ncmapls@github ~ % cat bio.txt
+sorry but I date only models.
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Сейчас в работе
+
+- [KantCodeFinal](https://github.com/BreezeAreaSay/KantCodeFinal)
