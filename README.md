@@ -1,11 +1,20 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cutive+Mono&amp;size=26&amp;pause=1600&amp;color=D4A8FF&amp;center=true&amp;vCenter=true&amp;width=360&amp;lines=nevercallmeagain;ncmapls%40github" alt="nevercallmeagain · ncmapls@github">
-</p>
-
-```text
-ncmapls@github ~ % whoami
-nevercallmeagain
-
-ncmapls@github ~ % cat bio.txt
-sorry but I date only models.
+```zsh
+ncmapls@github: ~/readme $ fastfetch
 ```
+
+<img src="assets/ryosuke-takahashi.webp" align="left" alt="Pixel art of Ryosuke Takahashi from Initial D" width="25%">
+
+```csharp
+---------------------------------------------
+username: ncmapls
+whoami:   nevercallmeagain
+bio:      sorry but I date only models.
+portrait: Ryosuke Takahashi / Initial D
+---------------------------------------------
+```
+
+<br clear="all">
+
+<p align="center">
+  <a href="https://github.com/ncmapls"><img src="https://img.shields.io/badge/GitHub-24283b?style=for-the-badge&amp;logo=github&amp;logoColor=c0caf5" alt="ncmapls on GitHub"></a>
+</p>
