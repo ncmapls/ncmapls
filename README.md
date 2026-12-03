@@ -35,8 +35,8 @@ hobbies: programming, gaming, anime/manga
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-opal-psi-50.vercel.app/api?username=ncmapls&amp;show_icons=true&amp;theme=tokyonight&amp;card_width=400&amp;line_height=24" width="48%" alt="ncmapls GitHub stats">
-  <img src="assets/most-used-languages.svg" width="48%" alt="Most Used Languages: Go, JavaScript, TypeScript">
+  <img src="https://github-readme-stats-opal-psi-50.vercel.app/api?username=ncmapls&amp;show_icons=true&amp;theme=tokyonight&amp;card_width=400&amp;line_height=24" width="350" height="151" alt="ncmapls GitHub stats">
+  <img src="assets/most-used-languages.svg" width="350" height="151" alt="Most Used Languages: Go, JavaScript, TypeScript">
 </p>
 
 <h3 align="center">Thanks for Reading &lt;3</h3>
