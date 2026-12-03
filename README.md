@@ -7,9 +7,11 @@ ncmapls@github: ~/readme $ fastfetch
 ```csharp
 ---------------------------------------------
 username: ncmapls
-whoami:   nevercallmeagain
-bio:      sorry but I date only models.
+whoami: programmer, code enjoyer
+pronouns: he/him
+os: windows 11 pro
 portrait: Ryosuke Takahashi / Initial D
+hobbies: programming, gaming, anime/manga
 ---------------------------------------------
 ```
 
@@ -19,7 +21,7 @@ portrait: Ryosuke Takahashi / Initial D
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,nodejs,react,rust,c,java,arch,neovim,git,gcp,aws,docker,postgres,mongodb" alt="Python, TypeScript, Node.js, React, Rust, C, Java, Arch Linux, Neovim, Git, Google Cloud, AWS, Docker, PostgreSQL and MongoDB">
+    <img src="https://skillicons.dev/icons?i=python,ts,nodejs,react,neovim,git,gcp,aws,docker,postgres,mongodb" alt="Python, TypeScript, React, Go, Git, Google Cloud, Docker, PostgreSQL and MongoDB">
   </a>
 </p>
 
