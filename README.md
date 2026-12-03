@@ -9,7 +9,3 @@ nevercallmeagain
 ncmapls@github ~ % cat bio.txt
 sorry but I date only models.
 ```
-
-### Сейчас в работе
-
-- [KantCodeFinal](https://github.com/BreezeAreaSay/KantCodeFinal)
