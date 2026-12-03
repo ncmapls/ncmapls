@@ -29,6 +29,7 @@ hobbies: programming, gaming, anime/manga
 
 <p align="center">
   <a href="https://github.com/ncmapls"><img src="https://img.shields.io/badge/GitHub-24283b?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://t.me/cloozy4ka"><img src="https://img.shields.io/badge/Telegram-24283b?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @cloozy4ka"></a>
   <!-- Replace you@example.com in both places with your public email, then uncomment the badge.
   <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/you%40example.com-24283b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
   -->
