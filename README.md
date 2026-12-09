@@ -7,11 +7,11 @@ ncmapls@github: ~/readme $ fastfetch
 ```csharp
 ---------------------------------------------
 username: ncmapls
-whoami: programmer, code enjoyer
+whoami: Programmer, AI ingineering
 pronouns: he/him
 os: windows 11 pro
 portrait: Ryosuke Takahashi / Initial D
-hobbies: programming, gaming, anime/manga
+hobbies: programming, gaming, mma
 ---------------------------------------------
 ```
 
